@@ -1,0 +1,6 @@
+{
+  "name": "NH-16 Twin-City Eco-Smart Corridor",
+  "description": "Interactive 3D architectural digital twin, BOT/PPP financial model, and Vasuki-Indicus-AI briefing platform for the 35 km NH-16 Twin-City Eco-Smart Corridor (Cuttack-Gopalpur to Khandagiri-Bhubaneswar).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

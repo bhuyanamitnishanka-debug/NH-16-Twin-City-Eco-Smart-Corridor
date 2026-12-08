@@ -4,7 +4,9 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig({
+  base: "/NH-16-Twin-City-Eco-Smart-Corridor/",
+});
   return {
     plugins: [
       react(),

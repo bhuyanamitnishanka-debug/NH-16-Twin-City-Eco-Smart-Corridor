@@ -10,11 +10,7 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
-      // Keep the existing copy-unbundled-src-assets plugin here.
-    ],
-    // Keep the rest of your existing config here.
-  };
-});
+      {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
         closeBundle(error?: Error): void {
@@ -36,7 +32,11 @@ export default defineConfig(() => {
       },
     },
     server: {
-      // HMR is disabled in AI Studio via DISABLE_HMR env var.
+      hmr: process.env.DISABLE_HMR !== 'true',
+      watch: process.env.DISABLE_HMR === 'true' ? null : {},
+    },
+  };
+});
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
